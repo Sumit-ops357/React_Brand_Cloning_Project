@@ -1,11 +1,15 @@
 import './App.css'
 import Navigation from './components/Navigation';
+import ContactHeader from './components/ContactHeader';
+import ContactForm from './components/ContactForm';
 
 function App() {
 
   return (
-    <div>
+    <div className="main-container">
       <Navigation />
+      <ContactHeader/>
+      <ContactForm/>
     </div>
   )
 }
