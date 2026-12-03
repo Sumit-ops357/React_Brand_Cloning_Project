@@ -5,7 +5,7 @@ import { IoMdMail } from "react-icons/io";
 
 const ContactForm = () => {
     return (
-        <section>
+        <section className="contact-form-section">
             <div className="contact-form">
                 <div className="contact-button">
                     <Button text="VIA SUPPORT CHAT" icon={<MdMessage fontSize="24px" />} />
@@ -18,9 +18,31 @@ const ContactForm = () => {
                     className="email-button"
                 />
 
+
+                <form>
+                    <div className="input-container">
+                        <label htmlFor="name">Name</label>
+                        <input type="text" placeholder="Enter your name" />
+                    </div>
+
+                    <div className="input-container">
+                        <label htmlFor="email">Email</label>
+                        <input type="email" placeholder="Enter your email"/>
+                    </div>
+
+                    <div className="input-container">
+                        <label htmlFor="message">Message</label>
+                        <input type="text-area" placeholder="Enter your message"/>
+                    </div>
+                </form>
+
+                <Button text="Submit"/>
+
             </div>
 
-            <div className="contact-image"></div>
+            <div className="contact-image">
+                <img src="/images/contact-logo.png" alt="contact logo" />
+            </div>
         </section>
     );
 }
