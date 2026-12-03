@@ -1,24 +1,83 @@
-# React Project
+# React Projects
 
-A React landing page for a footwear brand, built with React and Vite. The page includes a navigation bar, a hero message, shopping buttons, and links to online retailers.
+This repository contains two independent React applications built with Vite.
 
-## Requirements
+## Projects
 
-- Node.js (current LTS recommended)
-- npm
+### [React Project 1](./react-project)
+
+A footwear-brand landing page with navigation, a hero section, shopping buttons, and retailer links.
+
+### [React Project 2](./react-project2)
+
+A contact page with navigation, contact information, and a form with support-chat, call, and email actions.
+
+## Project structure
+
+### React Project 1
+
+```text
+react-project/
+├── public/
+│   ├── images/                 # Brand, shoe, and retailer images
+│   ├── favicon.svg
+│   └── icons.svg
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Hero.jsx
+│   │   └── Navigation.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+### React Project 2
+
+```text
+react-project2/
+├── public/
+│   ├── images/                 # Contact page images
+│   ├── favicon.svg
+│   └── icons.svg
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Button.jsx
+│   │   ├── ContactForm.jsx
+│   │   ├── ContactHeader.jsx
+│   │   └── Navigation.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
 
 ## Getting started
 
-From the project directory, install dependencies and start the development server:
+Each project has its own dependencies and development server. Open a terminal in the project directory you want to run, then install dependencies and start Vite:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite in your browser. The development server supports hot module replacement.
+For example:
 
-## Available scripts
+```bash
+cd react-project2
+npm install
+npm run dev
+```
+
+Both projects provide the following scripts:
 
 | Command | Description |
 | --- | --- |
@@ -26,28 +85,3 @@ Open the local URL printed by Vite in your browser. The development server suppo
 | `npm run build` | Create a production build in `dist/` |
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run Oxlint |
-
-## Project structure
-
-```text
-src/
-  components/
-    Hero.jsx
-    Navigation.jsx
-  App.jsx
-  App.css
-  main.jsx
-```
-
-The hero and navigation UI are composed in `src/App.jsx`; their styles are in `src/App.css`.
-
-## Images
-
-The components reference image files under `public/images/`:
-
-- `brand_logo.png`
-- `Shoe_photo.png`
-- `flipkart_logo.png`
-- `amazon_logo.png`
-
-Add these files at the listed paths for the logo, shoe image, and retailer icons to display.
